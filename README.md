@@ -1,6 +1,6 @@
 # M365 Audit Listener
 
-A .NET 8 web api application that listens to Microsoft 365 (Office 365) audit events via webhooks and processes them using the Office Management API.
+A .NET 8 web api application that listens to Microsoft 365 (Office 365) audit events via webhooks and processes them using the Office Management API.  This first version focus on receiving and validating webhook notifications, and fetching audit content securely using Azure AD authentication. It currently simply write the received audit in a temp file.  The futur release will persist it in Fabric for further analysis.
 
 ## Disclaimer
 
